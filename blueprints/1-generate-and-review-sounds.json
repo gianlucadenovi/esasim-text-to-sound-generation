@@ -5,7 +5,7 @@
     },
     "name": "1 · Generate and review sounds",
     "description": "Generate N WAV sound variations from one prompt and model; listen independently, inspect waveforms and compare generation metadata.",
-    "published_version": 16,
+    "published_version": 17,
     "updated": "2026-11-27 03:58:12",
     "graph": {
         "nodes": [

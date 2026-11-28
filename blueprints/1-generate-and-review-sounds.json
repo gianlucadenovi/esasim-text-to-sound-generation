@@ -6,7 +6,7 @@
     "name": "1 · Generate and review sounds",
     "description": "Generate N WAV sound variations from one prompt and model; listen independently, inspect waveforms and compare generation metadata.",
     "published_version": 19,
-    "updated": "2026-11-28 18:35:52",
+    "updated": "2026-11-28 18:42:38",
     "graph": {
         "nodes": [
             {
@@ -26,7 +26,7 @@
                     "model": "AudioLDM 2 Large",
                     "model_id": "",
                     "custom_family": "AudioLDM 2",
-                    "prompt": "A police siren wailing loudly as an emergency vehicle passes by on a city street, rising and falling tone, Doppler effect as it approaches and drives away. Realistic field recording, no music, no voices.",
+                    "prompt": "A sudden powerful thunderclap directly overhead, followed by a long low rolling rumble that slowly fades into a quiet rainstorm. Photorealistic field recording, no music, no voices.",
                     "count": 4,
                     "seconds": 8,
                     "seed": 1,
@@ -35,7 +35,7 @@
                     "candidates": 0,
                     "negative": "low quality, distorted, speech, music",
                     "token": "",
-                    "start_from_view": true
+                    "start_from_view": false
                 },
                 "title": "1 · Generate sound variations"
             },

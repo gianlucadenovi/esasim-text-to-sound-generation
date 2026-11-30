@@ -109,6 +109,8 @@ An [EsaSim](https://esacode.com/) project of the workspace Gianluca De Novi's wo
 
 The files the project's views draw with (3D models, textures, sounds), in [assets/](assets/):
 
+- [covers/323352e3-5f61-44af-9f37-2ce5deff5fa8.png](assets/covers/323352e3-5f61-44af-9f37-2ce5deff5fa8.png) · 209 KB
+- [covers/cover.jpg](assets/covers/cover.jpg) · 30 KB
 - [textures/esacode-logo.png](assets/textures/esacode-logo.png) · 25 KB
 
 Keys pasted in blocks (secret settings) are not saved here, nor are the team and the results of runs.

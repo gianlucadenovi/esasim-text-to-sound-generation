@@ -1,5 +1,5 @@
 // ── EsaSim block ──────────────────────────────────────────────────────
-// Sound Studio (ws-text-to-sound-studio) · version 6 · view, JavaScript: function render(ctx)
+// Sound Studio (ws-text-to-sound-studio) · version 7 · view, JavaScript: function render(ctx)
 // Three steps to sound effects: what it sounds like, where and how (space, character, what to leave out), how long and how many; a gear for the model; Generate starts a run and follows it with wavy ring
 // Workspace: Gianluca De Novi's workspace · Author: Gianluca De Novi
 // Saved: 2026-11-30
@@ -145,7 +145,7 @@ function render(ctx) {
     + '.ss.dk .ss-glass .ss-chip{background:var(--panel-2,#252632)}.ss.dk .ss-chip:hover,.ss.dk .ss-back:hover{background:var(--panel-2,#252632)}.ss.dk .ss-chip.on,.ss.dk .ss-glass .ss-chip.on{background:' + ACC + ';border-color:transparent;color:#fff}'
     + '.ss.dk .ss-m,.ss.dk input[type=number],.ss.dk input[type=text]{background:var(--panel-2,#252632);border-color:var(--line,#2e2f3a);color:var(--ink,#e7e5ef)}'
     + '.ss.dk .ss-m span{color:var(--ink-3,#8d8a9e)}.ss.dk .ss-m.on{background:rgba(238,107,67,.16);border-color:#f08a62}'
-    + '.ss.dk .ss-seg{background:var(--panel-2,#252632)}.ss.dk .ss-seg button{color:var(--ink-2,#b9b6c8)}.ss.dk .ss-seg button.on{background:var(--panel,#1d1e26);color:var(--ink,#e7e5ef)}'
+    + '.ss.dk .ss-seg{background:var(--panel-2,#252632)}.ss.dk .ss-seg button{color:var(--ink-2,#b9b6c8)}.ss.dk .ss-seg button.on{background:linear-gradient(135deg,#ee6b43,#3f74c9);color:#fff;box-shadow:0 2px 10px rgba(0,0,0,.4)}'
     + '.ss.dk .ss-tag{background:rgba(90,140,220,.22);color:#b9d2ff}.ss.dk .ss-ev{color:var(--ink-2,#b9b6c8)}.ss.dk .ss-read{background:var(--panel-2,#252632);color:var(--ink-2,#b9b6c8)}.ss.dk .ss-read b{color:#ffb08f}'
     + '.ss.dk .ss-dh{border-bottom-color:var(--line,#2e2f3a)}.ss.dk .ss-msg{background:var(--panel,#1d1e26);color:#ff9fb0}.ss.dk .ss-prog{background:rgba(255,255,255,.12)}'
     + '.ss.dk [data-o="pct"]{color:var(--ink,#e7e5ef)!important}'

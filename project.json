@@ -14,14 +14,14 @@
         {
             "name": "1 · Generate and review sounds",
             "file": "blueprints/1-generate-and-review-sounds.json",
-            "published_version": 20,
+            "published_version": 21,
             "nodes": 3
         }
     ],
     "blocks": [
         {
             "id": "ws-text-to-sound-studio",
-            "version": 6,
+            "version": 7,
             "name": "Sound Studio"
         },
         {

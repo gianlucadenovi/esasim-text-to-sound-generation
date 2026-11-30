@@ -97,11 +97,11 @@ An [EsaSim](https://esacode.com/) project of the workspace Gianluca De Novi's wo
 
 ### Blueprints in this repository
 
-- [1 · Generate and review sounds](blueprints/1-generate-and-review-sounds.json) · 3 blocks · version 20
+- [1 · Generate and review sounds](blueprints/1-generate-and-review-sounds.json) · 3 blocks · version 21
 
 ### Workspace blocks it uses
 
-- [Sound Studio](blocks/ws-text-to-sound-studio) · version 6
+- [Sound Studio](blocks/ws-text-to-sound-studio) · version 7
 - [Your sounds · listen, keep, delete](blocks/ws-your-sounds-listen-keep-delete) · version 1
 - [Text to sound effects](blocks/ws-text-to-sound-effects) · version 11
 

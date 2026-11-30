@@ -6,7 +6,7 @@
     "name": "1 · Generate and review sounds",
     "description": "Generate N WAV sound variations from one prompt and model; listen independently, inspect waveforms and compare generation metadata.",
     "published_version": 20,
-    "updated": "2026-11-30 18:39:41",
+    "updated": "2026-11-30 18:40:57",
     "graph": {
         "nodes": [
             {
@@ -127,7 +127,13 @@
                     "x": 0,
                     "y": 0,
                     "w": 6,
-                    "h": 16
+                    "h": 24
+                },
+                "sounds": {
+                    "x": 6,
+                    "y": 0,
+                    "w": 6,
+                    "h": 24
                 }
             }
         }

@@ -133,12 +133,18 @@ An [EsaSim](https://esacode.com/) project of the workspace Gianluca De Novi's wo
 
 ### Blueprints in this repository
 
-- [1 · Generate and review sounds](blueprints/1-generate-and-review-sounds.json) · 5 blocks · version 19
+- [1 · Generate and review sounds](blueprints/1-generate-and-review-sounds.json) · 3 blocks · version 20
 
 ### Workspace blocks it uses
 
-- [Text to Sound Studio](blocks/ws-text-to-sound-studio) · version 5
+- [Sound Studio](blocks/ws-text-to-sound-studio) · version 6
+- [Your sounds · listen, keep, delete](blocks/ws-your-sounds-listen-keep-delete) · version 1
 - [Text to sound effects](blocks/ws-text-to-sound-effects) · version 11
-- [Sound takes with downloads](blocks/ws-sound-takes-with-downloads) · version 2
 
-Keys pasted in blocks (secret settings) are not saved here. Datasets, results and the team stay in EsaSim.
+### Assets
+
+The files the project's views draw with (3D models, textures, sounds), in [assets/](assets/):
+
+- [textures/esacode-logo.png](assets/textures/esacode-logo.png) · 25 KB
+
+Keys pasted in blocks (secret settings) are not saved here, nor are the team and the results of runs.

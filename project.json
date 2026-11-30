@@ -14,25 +14,25 @@
         {
             "name": "1 · Generate and review sounds",
             "file": "blueprints/1-generate-and-review-sounds.json",
-            "published_version": 19,
-            "nodes": 5
+            "published_version": 20,
+            "nodes": 3
         }
     ],
     "blocks": [
         {
             "id": "ws-text-to-sound-studio",
-            "version": 5,
-            "name": "Text to Sound Studio"
+            "version": 6,
+            "name": "Sound Studio"
+        },
+        {
+            "id": "ws-your-sounds-listen-keep-delete",
+            "version": 1,
+            "name": "Your sounds · listen, keep, delete"
         },
         {
             "id": "ws-text-to-sound-effects",
             "version": 11,
             "name": "Text to sound effects"
-        },
-        {
-            "id": "ws-sound-takes-with-downloads",
-            "version": 2,
-            "name": "Sound takes with downloads"
         }
     ]
 }

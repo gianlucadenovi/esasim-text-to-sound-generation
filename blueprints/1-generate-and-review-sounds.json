@@ -5,23 +5,35 @@
     },
     "name": "1 · Generate and review sounds",
     "description": "Generate N WAV sound variations from one prompt and model; listen independently, inspect waveforms and compare generation metadata.",
-    "published_version": 19,
-    "updated": "2026-11-28 18:42:38",
+    "published_version": 20,
+    "updated": "2026-11-30 18:39:41",
     "graph": {
         "nodes": [
             {
                 "id": "studio",
                 "type": "ws-text-to-sound-studio",
-                "x": 540,
-                "y": 520,
-                "params": [],
-                "title": "START HERE · Prompt, settings & Generate sounds"
+                "x": 40,
+                "y": -600,
+                "params": {
+                    "gen_node": "generate"
+                },
+                "title": "START HERE · Sound Studio"
+            },
+            {
+                "id": "sounds",
+                "type": "ws-your-sounds-listen-keep-delete",
+                "x": 40,
+                "y": 40,
+                "params": {
+                    "volume": 80
+                },
+                "title": "2 · Your sounds"
             },
             {
                 "id": "generate",
                 "type": "ws-text-to-sound-effects",
-                "x": 0,
-                "y": 110,
+                "x": -560,
+                "y": -200,
                 "params": {
                     "model": "AudioLDM 2 Large",
                     "model_id": "",
@@ -38,84 +50,9 @@
                     "start_from_view": false
                 },
                 "title": "1 · Generate sound variations"
-            },
-            {
-                "id": "listen",
-                "type": "ws-sound-takes-with-downloads",
-                "x": 540,
-                "y": 100,
-                "params": {
-                    "autoplay": false,
-                    "volume": 80
-                },
-                "title": "2 · Listen to and download every variation"
-            },
-            {
-                "id": "waveforms",
-                "type": "waveform-view",
-                "x": 540,
-                "y": -100,
-                "params": {
-                    "lanes": "one lane each"
-                },
-                "title": "3 · Inspect audio waveforms"
-            },
-            {
-                "id": "details",
-                "type": "table-view",
-                "x": 540,
-                "y": 340,
-                "params": {
-                    "rows": 100
-                },
-                "title": "4 · Seeds, durations and generation times"
             }
         ],
         "edges": [
-            {
-                "id": "generate.sounds>listen.sounds",
-                "from": {
-                    "node": "generate",
-                    "port": "sounds"
-                },
-                "to": {
-                    "node": "listen",
-                    "port": "sounds"
-                }
-            },
-            {
-                "id": "generate.mp3>listen.mp3",
-                "from": {
-                    "node": "generate",
-                    "port": "mp3"
-                },
-                "to": {
-                    "node": "listen",
-                    "port": "mp3"
-                }
-            },
-            {
-                "id": "generate.sounds>waveforms.data",
-                "from": {
-                    "node": "generate",
-                    "port": "sounds"
-                },
-                "to": {
-                    "node": "waveforms",
-                    "port": "data"
-                }
-            },
-            {
-                "id": "generate.table>details.data",
-                "from": {
-                    "node": "generate",
-                    "port": "table"
-                },
-                "to": {
-                    "node": "details",
-                    "port": "data"
-                }
-            },
             {
                 "id": "generate.telemetry>studio.status",
                 "from": {
@@ -125,6 +62,61 @@
                 "to": {
                     "node": "studio",
                     "port": "status"
+                }
+            },
+            {
+                "id": "generate.telemetry>sounds.live",
+                "from": {
+                    "node": "generate",
+                    "port": "telemetry"
+                },
+                "to": {
+                    "node": "sounds",
+                    "port": "live"
+                }
+            },
+            {
+                "id": "generate.sounds>sounds.sounds",
+                "from": {
+                    "node": "generate",
+                    "port": "sounds"
+                },
+                "to": {
+                    "node": "sounds",
+                    "port": "sounds"
+                }
+            },
+            {
+                "id": "generate.mp3>sounds.mp3",
+                "from": {
+                    "node": "generate",
+                    "port": "mp3"
+                },
+                "to": {
+                    "node": "sounds",
+                    "port": "mp3"
+                }
+            },
+            {
+                "id": "generate.table>sounds.table",
+                "from": {
+                    "node": "generate",
+                    "port": "table"
+                },
+                "to": {
+                    "node": "sounds",
+                    "port": "table"
+                }
+            },
+            {
+                "id": "generate.metadata>sounds.manifest",
+                "from": {
+                    "node": "generate",
+                    "port": "metadata"
+                },
+                "to": {
+                    "node": "sounds",
+                    "port": "manifest"
                 }
             }
         ],
@@ -136,24 +128,6 @@
                     "y": 0,
                     "w": 6,
                     "h": 16
-                },
-                "listen": {
-                    "x": 6,
-                    "y": 6,
-                    "w": 6,
-                    "h": 10
-                },
-                "waveforms": {
-                    "x": 6,
-                    "y": 0,
-                    "w": 6,
-                    "h": 6
-                },
-                "details": {
-                    "x": 0,
-                    "y": 16,
-                    "w": 12,
-                    "h": 5
                 }
             }
         }

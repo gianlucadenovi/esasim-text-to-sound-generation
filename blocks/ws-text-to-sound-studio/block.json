@@ -1,24 +1,31 @@
 {
     "id": "ws-text-to-sound-studio",
     "version": "1",
-    "name": "Text to Sound Studio",
+    "name": "Sound Studio",
     "category": "Visualizers",
-    "icon": "chart",
+    "icon": "waveform",
     "side": "frontend",
     "customizable": true,
-    "summary": "Prompt-first sound generation: select model and settings and start a new run directly from the View, with live progress.",
-    "help": "Prompt, model and settings, a Generate sounds button that starts a run with those settings, and the live progress of the generator (connect its telemetry to Live generation progress). The generated takes are shown in a separate player panel.",
+    "summary": "Three steps to sound effects: what it sounds like, where and how (space, character, what to leave out), how long and how many; a gear for the model; Generate starts a run and follows it with wavy ring",
+    "help": "Wire the Live telemetry of the Text to sound effects block (node id generate) into Live progress. Step 1: the sound, with example ideas. Step 2: where it is heard, its character and what to leave out, added to your words (the line under them shows what the model reads). Step 3: the length (up to 10 s, or 47 s with Stable Audio Open) and how many takes (one seed each). The gear opens the model, first seed, steps, guidance, candidates and what to avoid. Generate starts a run with these settings for that run only. After a run: Change the space, New takes (the next seeds) or Something else. The view stays as it is when a run starts. The EsaSim logo comes from the project's assets (textures/esacode-logo.png).",
     "inputs": [
         {
             "id": "status",
-            "label": "Live generation progress",
+            "label": "Live progress",
             "type": "telemetry",
-            "optional": true,
-            "help": "Connect the generator telemetry to display stages and progress while it works."
+            "many": true,
+            "optional": true
         }
     ],
     "outputs": [],
-    "params": [],
+    "params": [
+        {
+            "key": "gen_node",
+            "label": "Text to sound node id",
+            "type": "text",
+            "default": "generate"
+        }
+    ],
     "view": {
         "w": 6,
         "h": 7,
@@ -28,6 +35,6 @@
         "run"
     ],
     "esasim": {
-        "version": 5
+        "version": 6
     }
 }
